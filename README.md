@@ -2,13 +2,11 @@
 
 Looks like you have landed on my GitHub profile. I am Brijesh [pronounced: bree-jaysh], a passionate software developer from India.
 
-- 🔭 Most of my time is spent building software backends for customers and other teams. 
+- 🔭 Most of my time is spent planning and building software for customers and other teams. 
 
-- 🌱 These days I am working with Go and the ecosystem around it. Cool things to learn on my bucket list include Flutter, Svelte and Rust.
+- 🌱 I have several years of experience with Go, Python and JS building and maintaining distributed services that power financial products like lending, cross-border remittances, stock investments, mutual funds, insurance and several other things that tie these together into holistic experiences solving user problems.
 
-- 💬 I try to build a strategy and plan stuff out as much as possible. That said I am quite flexible: ask some of my colleagues and they should vouch.
-
-- 📫 In my pastime I enjoy listening to music (synth-wave, soundtracks and retro), podcasts and watching sitcoms. 
+- 📫 In my pastime I enjoy the occasional random walk down the street, hiking, field games, music, podcasts and shows. 
 
 Feel free to ping me on [Twitter](https://twitter.com/martiandrover) or [LinkedIn](https://www.linkedin.com/in/brijesh-sahoo/) to talk about anything you think we might have in common!
 
